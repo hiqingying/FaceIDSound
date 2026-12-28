@@ -12,7 +12,7 @@
 普通第三方 iOS App / 自签 IPA 不能监听微信、支付宝、银行 App 等其他 App 的 Face ID 成功回调。本项目不是全局 Face ID 监听器。
 
 ## 云端编译
-仓库包含 GitHub Actions 工作流 `.github/workflows/build-unsigned-ipa.yml`。提交到 main 后会自动使用 GitHub macOS runner 编译未签名 IPA，并在 Actions Artifacts 中保留 7 天。
+仓库包含 GitHub Actions 工作流 `.github/workflows/build-unsigned-ipa.yml`。提交到 main 后会自动使用 GitHub macOS runner 编译未签名 IPA，并在 Actions Artifacts 中保留 7 天。也可以在 Actions 页面手动运行 **Build unsigned IPA**。
 
 在 iPhone 上打开仓库的 Actions 页面，等待 **Build unsigned IPA** 完成，进入运行记录下载 **FaceIDSound-unsigned-IPA**，解压得到 IPA，再导入全能签，使用你自己的证书签名安装。
 
